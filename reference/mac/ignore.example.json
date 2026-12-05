@@ -1,0 +1,8 @@
+{
+  "_説明": "わざとそうしているものを登録して、毎回鳴らないようにする。理由を必ず書く",
+  "ports": [
+    {"port": "5000", "name": "AirPlay受信（macOS標準）"},
+    {"port": "7000", "name": "AirPlay受信（macOS標準）"}
+  ],
+  "filevault": {"ignore": false, "reason": "例: 画面なしで再起動から自動復帰させたいので無効にしている"}
+}
